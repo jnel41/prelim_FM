@@ -1,0 +1,9 @@
+ezEML Data Archive Manifest
+ezEML Release 2023.05.31
+--------------------
+JSON
+STRIPS_Tyndall_pollinators.json
+5b186e472698f0332e5085a662933528
+XML
+STRIPS_Tyndall_pollinators.xml
+5f4dc1f10ebd738b611e707f1776941a

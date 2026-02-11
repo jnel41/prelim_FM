@@ -1,7 +1,0 @@
-"treatment_pkey","treatment","treatment_long","crop","treatment_year_plus_one","treatment_year_plus_two"
-1,"C2","corn_soy_rotation","corn","S2","C2"
-2,"CC","continuous_corn_stover_removed","corn","CC","CC"
-3,"CCW","continuous_corn_cover_crop_stover_removed","corn_rye","CCW","CCW"
-4,"P","prairie","prairie","P","P"
-5,"PF","prairie_fertilized","prairie_fertilized","PF","PF"
-6,"S2","soy_corn_rotation","soybean","C2","S2"

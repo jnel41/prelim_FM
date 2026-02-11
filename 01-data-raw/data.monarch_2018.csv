@@ -1,0 +1,25 @@
+"survey_date","site","prairie_strips","year","temperature_f","wind_speed_mph","survey_start_time","sky_cover","surround_mw_ramets","surround_flower_class","surround_dom_flower","in_plot_monarch_ct","out_plot_monarch_ct","extra_monarch_ct","number_common_surveyed","number_swamp_surveyed","number_butterfly_surveyed","egg_ct_common","egg_ct_swamp","egg_ct_butterfly","larvae_ct_common","larvae_ct_swamp","larvae_ct_buttefly","common_milkweed_ram","swamp_milkweed_ram","butterfly_milkweed_ram","aesclepias_syriaca_common_milkweed","zizia_aurea_golden_alexanders","melilotus_officinalis_yellow_sweetclover","pastinaca_sativa_wild_parsnip","echinacea_pallida_pale_purple_coneflower","trifolium_pratense_red_clover","trifolium_repens_white_clover","cirsium_spp_thistle","phlox_pilosa_prairie_phlox","convolulus_morning_glory","monarda_fistulosa_wild_bergamot","rudbeckia_hirta_black.eyed_susan","silphium_laciniatum_compass_plant","heliopsis_helianthoides_ox.eye","taraxacum_officinale_dandelion","silphium_perfoliatum_cup_plant","dalea_purpurea_purple_clover","desmodium_canadense_showy_tick_trefoil","verbena_stricta_hoary_vervain","cichorium_chickory","lactuca_serriola_prickly_lettuce","liatris_pycnostachya_prairie_blazing_star","ratibida_pinnata_yellow_coneflower","solidago_spp_goldenrod","chamaecrista_fasciculata_partridge_pea"
+2018-06-17,"GUT","Y",1,80,13,10:07:00,"mostly clear",0,1,"N/A",0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,1177,45,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-06-17,"GUT","N",1,82,12,08:30:00,"mostly clear",27,0,"N/A",1,0,0,10,0,0,0,0,0,0,0,0,24,0,0,2,0,0,14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-06-15,"SMI","Y",1,76,8,08:25:00,"clear",28,4,"Red Clover",3,1,1,10,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,738,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+2018-06-15,"SMI","N",1,82,8,09:50:00,"clear",29,1,"N/A",0,0,1,10,0,0,0,0,0,0,0,0,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-06-16,"STN","Y",1,80,7,08:25:00,"mostly cloudy",0,2,"Golden Alexander",2,0,1,5,0,0,0,0,0,0,0,0,0,0,0,0,492,0,0,2,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0
+2018-06-16,"STN","N",1,82,7,09:40:00,"mostly clear",1,1,"N/A",0,0,1,0,0,0,0,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-06-15,"SME","Y",1,87,10,12:00:00,"clear",46,5,"Thistle",5,1,0,10,0,0,0,0,0,0,0,0,2,0,0,0,15,175,0,1,115,1,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-06-15,"SME","N",1,85,10,11:00:00,"clear",71,2,"Red Clover",0,0,0,10,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-07-17,"GUT","Y",1,82,6,12:47:00,"mostly clear",3,5,"Black-eyed Susan",0,0,2,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,133,0,0,0,0,0,132,11,0,0,0,0,0,0
+2018-07-17,"GUT","N",1,81,6,11:55:00,"Mostly Clear",6,1,"N/A",0,1,1,10,0,0,0,0,0,5,0,0,12,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-07-16,"SMI","Y",1,75,9,09:00:00,"Clear",22,4,"Black-eyed Susan",3,1,1,5,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,89,0,0,268,760,13,160,10,57,31,0,0,0,0,0,0,0,0
+2018-07-16,"SMI","N",1,75,9,10:05:00,"Clear",17,3,"White Clover",1,0,0,10,0,0,0,0,0,0,0,0,17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-07-17,"STN","Y",1,76,3,09:48:00,"Mostly Clear",2,5,"Black-eyed Susan",1,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,85,930,0,0,0,0,0,0,0,0,0,2,0,0,0
+2018-07-17,"STN","N",1,76,2,09:05:00,"Mostly Clear",8,2,"Chickory",0,0,0,10,0,0,0,0,0,0,0,0,41,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,130,5,0,0,0,0
+2018-07-16,"SME","Y",1,81,6,12:07:00,"Clear",22,5,"Black-eyed Susan",1,0,0,10,1,0,0,0,0,0,0,0,4,0,0,0,0,0,0,17,0,0,58,0,0,26,705,0,45,1,0,0,0,0,0,0,0,0,0,0
+2018-07-16,"SME","N",1,79,8,11:20:00,"Clear",42,2,"Prairie Phlox",1,0,0,10,0,0,0,0,0,2,0,0,48,0,0,2,0,0,0,0,0,0,0,5,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-08-03,"GUT","Y",1,85,8,12:17:00,"Clear",3,4,"Yellow Coneflower",1,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0,214,0,0,0,5,71,0,0
+2018-08-03,"GUT","N",1,83,8,11:32:00,"Clear",21,1,"N/A",0,0,1,10,0,0,0,0,0,0,0,0,13,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-08-07,"SMI","Y",1,70,5,09:38:00,"Clear",11,5,"Yellow Coneflower",1,3,1,5,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,102,12,6,0,0,0,0,334,0,0
+2018-08-07,"SMI","N",1,70,5,10:18:00,"Clear",29,2,"Thistle",0,0,1,10,0,0,0,0,0,1,0,0,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2018-08-03,"STN","Y",1,73,8,09:48:00,"Clear",0,5,"Black-eyed Susan",0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,94,586,0,0,0,0,0,0,0,0,0,3,0,0,0
+2018-08-03,"STN","N",1,70,8,09:00:00,"Clear",12,2,"Chickory",0,0,0,10,0,0,0,0,0,0,0,0,21,0,0,0,0,0,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,80,119,0,0,0,0
+2018-08-07,"SME","Y",1,77,5,12:09:00,"Mostly Cloudy",34,5,"Yellow Coneflower",1,8,1,10,1,0,0,0,0,1,0,0,7,1,0,0,0,0,0,0,0,0,0,0,0,0,5,0,29,0,0,0,4,0,0,0,0,85,45,6
+2018-08-07,"SME","N",1,76,5,11:20:00,"Mostl Cloudy",17,3,"Red Clover",2,2,0,10,0,0,0,0,0,0,0,0,65,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
